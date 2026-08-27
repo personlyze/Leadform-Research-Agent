@@ -1,0 +1,7 @@
+streamlit
+pandas
+duckduckgo_search
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+playwright

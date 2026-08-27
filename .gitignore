@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+google_client.json
+google_token.json
+client_secret*.json
+screenshots/
